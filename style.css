@@ -1,0 +1,25 @@
+.titre {
+    color: rgb(30, 171, 138);
+    font-family: Comic Sans, Comic Sans MS , sans-serif;
+    text-decoration: underline;
+    padding: 30px;
+    background: #cccccc;
+    display: flex;
+}
+
+.toolbar {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.toolbar .spacer {
+  flex: 1 1 auto;
+}
+
+.pp {
+    align-items: end;
+}
+
+.liens {
+    display: flex;
+}
